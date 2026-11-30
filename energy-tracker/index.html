@@ -275,7 +275,7 @@
 
   <div class="section" id="permissions">
     <div class="section-header"><div class="section-num">06</div><h2>App permissions</h2></div>
-    <p>Electricity Bill Calculator requests only the permissions below. No sensitive device resources such as camera, microphone, contacts or location are accessed; bill scan uses your camera app or the photo picker instead of a camera permission.</p>
+    <p>Electricity Bill Calculator declares only the permissions below; some are added by the Google libraries it uses for ads, statistics and reminders. No sensitive device resources such as camera, microphone, contacts or location are accessed; bill scan uses your camera app or the photo picker instead of a camera permission.</p>
     <div class="card-block">
       <table style="width:100%;border-collapse:collapse;font-size:14px">
         <thead>
@@ -301,9 +301,29 @@
             <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">POST_NOTIFICATIONS</td>
             <td style="padding:10px 0;color:var(--text-secondary)">For meter-reading, bill-due and weekly-report reminders. Asked only after you agree to reminders.</td>
           </tr>
-          <tr>
+          <tr style="border-bottom:1px solid var(--border)">
             <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">RECEIVE_BOOT_COMPLETED</td>
             <td style="padding:10px 0;color:var(--text-secondary)">Restores your reminders after the phone restarts.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">ACCESS_ADSERVICES_AD_ID<br>ACCESS_ADSERVICES_ATTRIBUTION<br>ACCESS_ADSERVICES_TOPICS</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Declared by the Google ads library for Android's Privacy Sandbox: an ad ID, ad measurement and interest topics that Android manages on your phone. You can control them in Android Settings → Security &amp; privacy → Privacy → Ads, where available.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Declared by Firebase Analytics to learn how the app was installed from Google Play (for example, from a store search). It reads no personal data.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">WAKE_LOCK</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Lets Firebase and the reminder scheduler finish a short task, such as sending statistics or showing a reminder, while the phone is asleep.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">FOREGROUND_SERVICE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Declared by the Android background-work library used by Firebase and AdMob for short tasks. The app runs no ongoing background service.</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">VIBRATE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Notification vibration for reminders.</td>
           </tr>
         </tbody>
       </table>
