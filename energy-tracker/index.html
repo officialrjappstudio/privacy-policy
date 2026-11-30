@@ -1,111 +1,372 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Privacy Policy for Electricity Bill Calculator (Energy Tracker)
-</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electricity Bill Calculator – Privacy Policy</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-body { padding: 50px; font-family: Arial, Helvetica, sans-serif; }
-h1 { font-size: 36px; }
-h2 { font-size: 28px; }
-b { margin-top: 10px; line-height:2em; }
+  :root {
+    --primary:       #1A2340;
+    --accent:        #185FA5;
+    --accent-tint:   #E6F1FB;
+    --bg-page:       #F5F6FA;
+    --bg-card:       #FFFFFF;
+    --text-primary:  #1A2340;
+    --text-secondary:#4A5271;
+    --text-hint:     #8B90A8;
+    --border:        #E2E5EF;
+    --success-fill:  #DCF5EB;
+    --success-text:  #0F6E56;
+    --warning-fill:  #FEF3DC;
+    --warning-text:  #854F0B;
+    --info-fill:     #E6F1FB;
+    --info-text:     #185FA5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary:       #4D6FD0;
+      --accent:        #85B7EB;
+      --accent-tint:   #0C2244;
+      --bg-page:       #111827;
+      --bg-card:       #1E2A45;
+      --text-primary:  #E8EBF5;
+      --text-secondary:#9AA3C0;
+      --text-hint:     #5B6480;
+      --border:        #2D3D5C;
+      --success-fill:  #0D3D2A;
+      --success-text:  #5DCAA5;
+      --warning-fill:  #3D2500;
+      --warning-text:  #EF9F27;
+      --info-fill:     #0C2244;
+      --info-text:     #85B7EB;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--bg-page); color: var(--text-primary); line-height: 1.75; font-size: 16px; }
+
+  header { background: var(--primary); padding: 48px 24px 40px; text-align: center; }
+  .app-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 50px; padding: 6px 16px 6px 8px; margin-bottom: 20px; }
+  .app-icon { width: 32px; height: 32px; background: var(--accent); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+  .app-icon svg { width: 18px; height: 18px; }
+  .app-badge span { font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.85); letter-spacing: 0.02em; }
+  header h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 40px); font-weight: 400; color: #ffffff; margin-bottom: 10px; letter-spacing: -0.01em; }
+  header p { font-size: 14px; color: rgba(255,255,255,0.55); }
+
+  .top-banner { max-width: 720px; margin: -20px auto 0; padding: 0 16px; position: relative; z-index: 10; }
+  .top-banner-inner { background: var(--warning-fill); border: 1px solid var(--warning-text); border-radius: 14px; padding: 14px 20px; display: flex; align-items: flex-start; gap: 12px; }
+  .banner-icon { width: 32px; height: 32px; flex-shrink: 0; background: var(--warning-text); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .banner-icon svg { width: 16px; height: 16px; }
+  .top-banner-inner p { font-size: 14px; font-weight: 500; color: var(--warning-text); line-height: 1.5; }
+  .top-banner-inner p span { font-weight: 400; opacity: 0.85; }
+
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 16px 80px; }
+
+  .toc { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 24px; margin-bottom: 36px; }
+  .toc-title { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.09em; color: var(--text-hint); margin-bottom: 14px; }
+  .toc ol { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; padding: 0; counter-reset: toc; }
+  .toc ol li { counter-increment: toc; }
+  .toc ol li a { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--accent); text-decoration: none; padding: 4px 0; transition: opacity .15s; }
+  .toc ol li a::before { content: counter(toc, decimal-leading-zero); font-size: 11px; font-weight: 600; color: var(--text-hint); min-width: 22px; }
+  .toc ol li a:hover { opacity: 0.7; }
+  @media (max-width: 480px) { .toc ol { grid-template-columns: 1fr; } }
+
+  .section { margin-bottom: 40px; scroll-margin-top: 24px; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .section-num { width: 28px; height: 28px; flex-shrink: 0; background: var(--accent-tint); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 0.02em; }
+  h2 { font-family: 'DM Serif Display', serif; font-size: 20px; font-weight: 400; color: var(--text-primary); letter-spacing: -0.01em; }
+  p { font-size: 15px; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.75; }
+  p:last-child { margin-bottom: 0; }
+  ul { padding-left: 0; list-style: none; margin-bottom: 12px; }
+  ul li { font-size: 15px; color: var(--text-secondary); padding: 5px 0 5px 22px; position: relative; line-height: 1.65; }
+  ul li::before { content: ''; position: absolute; left: 6px; top: 13px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: 0.6; }
+  strong { color: var(--text-primary); font-weight: 600; }
+  a { color: var(--accent); }
+
+  .card-block { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin-top: 12px; }
+  .card-block p { margin: 0; font-size: 14px; }
+  .card-block ul { margin: 10px 0 0; }
+  .card-block ul li { font-size: 14px; }
+
+  .info-block { background: var(--info-fill); border-left: 3px solid var(--info-text); border-radius: 0 10px 10px 0; padding: 14px 18px; margin: 14px 0; }
+  .info-block p { font-size: 14px; color: var(--info-text); margin: 0; }
+
+  .ad-format-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+  @media (max-width: 480px) { .ad-format-grid { grid-template-columns: 1fr; } }
+  .ad-format-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .ad-format-card .label { font-size: 11px; font-weight: 600; color: var(--text-hint); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 4px; }
+  .ad-format-card .name { font-size: 15px; font-weight: 600; color: var(--text-primary); margin-bottom: 4px; }
+  .ad-format-card .desc { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-tint); color: var(--accent); font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 20px; }
+  .pill svg { width: 13px; height: 13px; flex-shrink: 0; }
+  .pill a { color: var(--accent); text-decoration: none; }
+
+  .contact-card { background: var(--primary); border-radius: 14px; padding: 24px; display: flex; align-items: flex-start; gap: 16px; }
+  .contact-icon { width: 40px; height: 40px; flex-shrink: 0; background: rgba(255,255,255,0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+  .contact-icon svg { width: 20px; height: 20px; }
+  .contact-card h3 { font-size: 15px; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .contact-card p { font-size: 13px; color: rgba(255,255,255,0.6); margin: 0; }
+  .contact-card a { color: #85B7EB; text-decoration: none; }
+
+  hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+  footer { text-align: center; padding: 0 16px 40px; }
+  footer p { font-size: 13px; color: var(--text-hint); margin: 0; }
+  .footer-logo { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .footer-logo .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
+  .footer-logo span { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
 </style>
 </head>
-
 <body>
-<h1>Privacy Policy for Electricity Bill Calculator (Energy Tracker) Mobile Application</h1>
-<p>This policy is effective as of 1-December-2026</p>
 
-<p>Thank you for choosing Electricity Bill Calculator, also known as Energy Tracker (package <code>com.sapientinfo.energytracker</code>), published by RJ App Studio. This Privacy Policy explains what information the app handles, what stays on your device, what is shared with third-party services, and the choices you have.</p>
+<header>
+  <div class="app-badge">
+    <div class="app-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+      </svg>
+    </div>
+    <span>Electricity Bill Calculator</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>Last updated: 1 December 2026 &nbsp;·&nbsp; Effective immediately</p>
+</header>
 
-<p><b>The short version:</b> the meter readings, bills, tariff, appliances and amounts you enter never leave your phone. The app has no accounts, and we run no servers that receive your data. The app shows ads served by Google AdMob and, unless you turn it off, sends usage statistics and crash reports to Google Firebase. Those Google services receive device-level information described below, never your figures.</p>
+<div class="top-banner">
+  <div class="top-banner-inner">
+    <div class="banner-icon">
+      <svg viewBox="0 0 16 16" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="8" cy="8" r="6"/><line x1="8" y1="5" x2="8" y2="8"/><line x1="8" y1="11" x2="8.01" y2="11"/>
+      </svg>
+    </div>
+    <p>This app is <strong>free and supported by ads</strong> via Google AdMob, and uses <strong>Google Firebase</strong> for usage statistics and crash reports. <span>Your meter readings, bills, tariff, appliances and amounts never leave your phone. In the EEA, UK and Switzerland, ads are requested only after Google's consent message.</span></p>
+  </div>
+</div>
 
-<h2>1. Information Stored Only on Your Device</h2>
-The following is saved in the app's private storage on your phone and is never sent to us or to any third party:
-<ul>
-<li>Your connections: name, approved load, billing cycle and monthly budget;</li>
-<li>Meter readings, bills (units, amount, dates, paid status) and the tariff slabs you enter;</li>
-<li>Your appliances, split-bill names and amounts, and the inputs to the app's calculators;</li>
-<li>Your settings (theme, reminders, usage-data choice) and small counters the app uses to limit how often it shows full-screen ads and to remember an ad-free pass.</li>
-</ul>
-All bill estimates, forecasts, bill checks and calculator results are worked out on your device. The home-screen widget, if you add it, shows your forecast from the same on-device data.
-<br /><br />
-The name, consumer number and electricity company you type for a complaint PDF are placed in the PDF only and are not saved in the app.
+<div class="container">
 
-<h2>2. Advertisements (Google AdMob)</h2>
-The app is free and is supported by ads served through Google AdMob (the Google Mobile Ads SDK), a service of Google LLC. The Home screen, data-entry screens and calculator results are kept free of ads. The app uses:
-<ul>
-<li><b>Banner ads</b> at the bottom of some screens, such as Track, Check and Tools;</li>
-<li><b>Native ads</b>: an ad card labelled "Ad", placed after a list such as your readings or appliances;</li>
-<li><b>Interstitial ads</b>: a full-screen ad after a finished task, such as saving a bill. They are limited in number and can always be closed;</li>
-<li><b>Rewarded video (optional)</b>: only if you choose it, watch one video to turn off all other ads for 24 hours.</li>
-</ul>
-To serve and measure ads and to prevent fraud, Google may collect:
-<ul>
-<li>Your device's advertising ID;</li>
-<li>IP address and approximate location derived from it;</li>
-<li>Device and app information, such as model, operating system version, language and app version;</li>
-<li>Ad interactions, such as which ads were shown or tapped, and diagnostic data.</li>
-</ul>
-This data goes directly to Google; we cannot see it. <b>Ad requests from this app contain no keywords or content from your readings, bills or calculations.</b> Google's use of this information is governed by its own policies: <br />
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#data-collected">Information collected</a></li>
+      <li><a href="#admob">Google AdMob &amp; ads</a></li>
+      <li><a href="#analytics">Usage statistics &amp; crash reports</a></li>
+      <li><a href="#your-data">Your readings, bills and appliances</a></li>
+      <li><a href="#permissions">App permissions</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#your-rights">Your rights</a></li>
+      <li><a href="#changes">Policy changes</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </div>
 
-1.	<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> <br />
-2.	<a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses information from apps that use its services</a><br />
-3.	<a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank">Google AdMob</a><br />
+  <div class="section" id="overview">
+    <div class="section-header"><div class="section-num">01</div><h2>Overview</h2></div>
+    <p>RJ App Studio ("we", "our", "us") built Electricity Bill Calculator (also known as Energy Tracker, package <code>com.sapientinfo.energytracker</code>) as a free utility app to track meter readings, estimate and check electricity bills, and compare appliances. This page explains what information is handled when you use the app and who handles it.</p>
+    <p>The app is free and supported by advertising through Google AdMob, and uses Google Firebase to measure how the app is used and to report crashes. Both are provided by Google and may collect certain device and usage information. Everything you enter (readings, bills, tariff, appliances and calculator values) is stored and processed on your device only; we never collect or receive it, and neither does any advertiser.</p>
+  </div>
 
-<h2>3. Your Ad Choices</h2>
-<ul>
-<li><b>Consent (EEA, UK and Switzerland):</b> before any ad is requested, the app shows Google's consent form where the law requires it. You can consent, decline, or choose purposes one by one, and change your choice at any time in the app under Settings &rarr; Ads &rarr; Ad privacy choices.</li>
-<li><b>Personalised ads:</b> you can reset or delete your advertising ID, or opt out of ads personalisation, in your Android settings under Google &rarr; Ads (or Privacy &rarr; Ads, depending on your device). You will still see ads, but they will not be based on your interests. You can also visit <a href="https://myadcenter.google.com" target="_blank">My Ad Center</a>.</li>
-<li><b>Ad-free pass:</b> in Settings &rarr; Ads, or from the "Remove ads" link above a banner, you can choose to watch one rewarded video to switch off all other ads for 24 hours. This is optional; no feature of the app depends on it.</li>
-</ul>
+  <div class="section" id="data-collected">
+    <div class="section-header"><div class="section-num">02</div><h2>Information collected</h2></div>
+    <p>Two kinds of data leave your phone, both handled by Google as a service provider:</p>
+    <div class="card-block" style="margin-bottom:10px">
+      <p><strong>Data we receive directly — none about you.</strong> We run no servers or user database, and you do not create an account. We do not receive your name, contact details, readings, bills or amounts. We do see anonymous, aggregated usage statistics and crash reports in the Firebase console (see Section 04).</p>
+    </div>
+    <div class="card-block" style="margin-bottom:10px">
+      <p><strong>Data collected by Google AdMob (ads).</strong> As part of displaying advertisements, AdMob may automatically collect:</p>
+      <ul>
+        <li>Advertising ID (Google Advertising ID / GAID)</li>
+        <li>Device type, model, and Android OS version</li>
+        <li>IP address (used to infer general location for ad targeting)</li>
+        <li>Ad interaction events (impressions, clicks) and crash and diagnostic information</li>
+        <li>App language and locale settings</li>
+      </ul>
+    </div>
+    <div class="card-block">
+      <p><strong>Data collected by Google Firebase (usage statistics and crash reports).</strong> Unless you turn it off, it may collect:</p>
+      <ul>
+        <li>An app-instance identifier generated for this installation (it is not your Advertising ID, which analytics does not use in this app)</li>
+        <li>Device model, Android version, app version, language and approximate country from your IP address</li>
+        <li>Anonymous events such as "reading added", "bill added" or "tool opened"</li>
+        <li>Crash reports: the technical error, device model and Android version at the time of the crash</li>
+      </ul>
+      <p>Event data never includes any reading, bill amount, tariff or other value you typed.</p>
+    </div>
+  </div>
 
-<h2>4. Usage Statistics and Crash Reports (Google Firebase)</h2>
-<ul>
-<li><b>Firebase Analytics</b> records which features are used (for example "bill added" or "tool opened") with an app-instance identifier, device type and approximate country. It is set up without the advertising ID and without ad personalisation, and its events never include your readings, bills or amounts.</li>
-<li><b>Firebase Crashlytics</b> sends a crash report (the technical error, device model and OS version) when the app crashes, so we can fix it.</li>
-<li><b>Firebase Remote Config</b> downloads updates to the app's reference data, such as appliance lists and complaint contacts. It sends nothing you entered.</li>
-</ul>
-You can turn Analytics and Crashlytics off at any time in the app under Settings &rarr; Privacy &rarr; Share usage data. Firebase processes this data under the <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase privacy terms</a>.
+  <div class="section" id="admob">
+    <div class="section-header"><div class="section-num">03</div><h2>Google AdMob &amp; advertising</h2></div>
+    <p>Ads are served by <strong>Google AdMob</strong>. The Home screen, data-entry screens and calculator results stay free of ads. The following ad formats appear in the app:</p>
+    <div class="ad-format-grid">
+      <div class="ad-format-card">
+        <div class="label">Format</div>
+        <div class="name">Banner ads</div>
+        <div class="desc">A small strip above the tab bar on Track, Check and Tools, and on Complaint contacts. Never on Home.</div>
+      </div>
+      <div class="ad-format-card">
+        <div class="label">Format</div>
+        <div class="name">Native ads</div>
+        <div class="desc">A card marked "Ad" after a list, such as your readings, bills or appliances. One ad per screen.</div>
+      </div>
+      <div class="ad-format-card">
+        <div class="label">Format</div>
+        <div class="name">Interstitial ads</div>
+        <div class="desc">Occasionally, after you save a new bill or reading, or share a complaint PDF. Never in your first two sessions, at least three minutes apart, at most three a day. Always dismissible.</div>
+      </div>
+      <div class="ad-format-card">
+        <div class="label">Format</div>
+        <div class="name">Rewarded video (optional)</div>
+        <div class="desc">Only if you choose it: watch one video to switch off all other ads for 24 hours.</div>
+      </div>
+    </div>
+    <p>Ad requests from this app contain no keywords or content from your readings, bills or calculations. In the EEA, UK and Switzerland, Google's consent message asks you first, before any ad is requested, and ads are personalised only if you agree. Elsewhere, Google may personalise ads using your Advertising ID unless you opt out in Android settings (below). Google's handling of this data is governed by its own privacy policy:</p>
+    <div class="pill-row">
+      <span class="pill">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2z"/><line x1="8" y1="6" x2="8" y2="8"/><line x1="8" y1="10" x2="8.01" y2="10"/></svg>
+        <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>
+      </span>
+      <span class="pill">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="12" height="12" rx="2"/><path d="M5 8h6M8 5v6"/></svg>
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob data practices</a>
+      </span>
+      <span class="pill">
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses data from apps</a>
+      </span>
+    </div>
+    <div class="info-block">
+      <p><strong>To opt out of personalised ads on Android:</strong> Go to Settings → Google → Ads → Delete advertising ID (Android 12+), or toggle "Opt out of Ads Personalisation" on Android 11 and below. You will still see ads but they will not be targeted based on your interests.</p>
+    </div>
+    <div class="info-block" style="margin-top:10px">
+      <p><strong>Ad-free pass:</strong> in Settings → Ads, or from the "Remove ads" link above a banner, you can choose to watch one rewarded video ad to switch off all other ads in the app for 24 hours. It is optional; nothing in the app requires it, and closing the video early earns nothing. The time the pass ends is stored on your phone.</p>
+    </div>
+  </div>
 
-<h2>5. Bill Scan, Sharing and Reminders</h2>
-<ul>
-<li><b>Bill scan:</b> the photo comes from your phone's camera app or photo picker, and its text is read on your phone by Google ML Kit's on-device text recognition. The photo is never uploaded, and the app does not save it with your bill. You always check the fields before saving.</li>
-<li><b>Sharing:</b> when you create a complaint PDF or share a split bill, the app hands it to Android's share screen and you choose where it goes. We do not receive a copy.</li>
-<li><b>Reminders:</b> meter-reading, bill-due and weekly-report notifications are scheduled on your phone and need no server. You can turn them off in the app's Settings or in Android's notification settings.</li>
-</ul>
+  <div class="section" id="analytics">
+    <div class="section-header"><div class="section-num">04</div><h2>Usage statistics &amp; crash reports</h2></div>
+    <p>We use <strong>Google Analytics for Firebase</strong> to learn which features are used, and <strong>Firebase Crashlytics</strong> to find and fix crashes. Analytics is set up without the Advertising ID and without ad personalisation. <strong>Firebase Remote Config</strong> downloads updates to the app's reference data, such as appliance lists and complaint contacts, and sends nothing you entered.</p>
+    <div class="info-block">
+      <p><strong>You can turn usage statistics and crash reports off at any time</strong> in <strong>Settings → Privacy → Share usage data</strong>. Every feature keeps working. In the EEA, UK and Switzerland, your ad consent choices are separate and can be changed in <strong>Settings → Ads → Ad privacy choices</strong>.</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill">
+        <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase privacy and security</a>
+      </span>
+      <span class="pill">
+        <a href="https://support.google.com/analytics/answer/6004245" target="_blank">Google Analytics safeguarding data</a>
+      </span>
+    </div>
+  </div>
 
-<h2>6. App Permissions</h2>
-<ul>
-<li><b>Internet and network state:</b> to load ads, send usage statistics and crash reports, and download reference-data updates;</li>
-<li><b>Advertising ID and Android ad-services permissions:</b> used by AdMob for ad serving and measurement;</li>
-<li><b>Notifications:</b> for reminders, asked only after you agree to reminders;</li>
-<li><b>Run at startup:</b> to re-schedule your reminders after the phone restarts.</li>
-</ul>
-The app does not request camera (bill scan uses your camera app or photo picker instead), microphone, location, contacts, phone or storage permissions.
+  <div class="section" id="your-data">
+    <div class="section-header"><div class="section-num">05</div><h2>Your readings, bills and appliances</h2></div>
+    <p>Everything you enter — connections (name, approved load, billing cycle, budget), meter readings, bills (units, amount, dates, paid status), your tariff slabs, appliances, split-bill names and amounts, and calculator values — is calculated <strong>on your device</strong> and stored <strong>only in the app's private storage on your phone</strong>. It is:</p>
+    <ul>
+      <li>Never sent to us (we operate no servers) and never accessible to Google AdMob, Firebase or any advertiser</li>
+      <li>Kept until you delete it in the app (swipe away a reading or appliance, or delete a bill from its edit screen), clear the app's storage in Android settings, or uninstall the app</li>
+      <li>Not included in analytics: events record only that an action happened, never the values</li>
+    </ul>
+    <p><strong>Bill scan:</strong> the photo comes from your phone's camera app or photo picker, and its text is read on your phone by Google ML Kit's on-device text recognition. The photo is never uploaded, and the app does not save it with your bill. You always check the fields before saving.</p>
+    <p><strong>Complaint PDF and split bill:</strong> the name, consumer number and electricity company you type for a complaint PDF go into the PDF only and are not saved. PDFs and split-bill messages are created on your phone and handed to the Android share sheet; you choose where they go.</p>
+    <p><strong>Reminders</strong> (meter reading, bill due, weekly report) are scheduled on your phone and send nothing anywhere. The <strong>home-screen widget</strong> shows your forecast from the same on-device data. The app also keeps a few counters on your phone to limit ads: how many times it has been opened, when it last showed a full-screen ad, and when an ad-free pass ends.</p>
+  </div>
 
-<h2>7. Data Sharing</h2>
-We do not sell, rent or trade any personal information, and we hold none of your app data. The only data flows are from your device directly to Google (AdMob and Firebase), as described above. We would disclose information only if required by Indian law (including the IT Act 2000 and the DPDP Act 2023), a court order or a lawful government request.
+  <div class="section" id="permissions">
+    <div class="section-header"><div class="section-num">06</div><h2>App permissions</h2></div>
+    <p>Electricity Bill Calculator requests only the permissions below. No sensitive device resources such as camera, microphone, contacts or location are accessed; bill scan uses your camera app or the photo picker instead of a camera permission.</p>
+    <div class="card-block">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:8px 0;font-weight:600;color:var(--text-primary);width:42%">Permission</td>
+            <td style="padding:8px 0;font-weight:600;color:var(--text-primary)">Purpose</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">INTERNET</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Required by Google AdMob and Firebase to fetch ads, send anonymous usage statistics and crash reports, and download reference-data updates.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">ACCESS_NETWORK_STATE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Lets the ads and analytics libraries check connectivity first.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">com.google.android.gms.permission.AD_ID</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Declared by the Google ads library; lets AdMob read the Advertising ID for ads.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">POST_NOTIFICATIONS</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">For meter-reading, bill-due and weekly-report reminders. Asked only after you agree to reminders.</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">RECEIVE_BOOT_COMPLETED</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Restores your reminders after the phone restarts.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 
-<h2>8. Data Retention and Deletion</h2>
-We hold nothing on our servers, so there is nothing for us to delete. Your data on your device stays until you remove it: delete a reading or appliance by swiping it away, or a bill from its edit screen; clear everything in Android Settings &rarr; Apps &rarr; Electricity Bill Calculator &rarr; Storage &rarr; Clear storage; or uninstall the app. To manage data held by Google, visit <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a>.
+  <div class="section" id="children">
+    <div class="section-header"><div class="section-num">07</div><h2>Children's privacy</h2></div>
+    <p>Electricity Bill Calculator is a household utility intended for users aged 13 and above. It is not directed at children under 13.</p>
+    <p>We do not knowingly collect personal information from children. Google AdMob is configured to serve general-audience ads in this app, not interest-based ads targeted at children.</p>
+    <p>If you are a parent or guardian and believe your child under 13 is using this app, please contact us and we will ensure appropriate measures are taken in line with COPPA and applicable Indian laws.</p>
+  </div>
 
-<h2>Data Security</h2>
-Your app data is kept in the app's private storage, which other apps cannot read, and information sent to Google's services is encrypted in transit. However, please note that no method of transmission over the internet or electronic storage is completely secure, and we cannot guarantee the absolute security of your information.
+  <div class="section" id="your-rights">
+    <div class="section-header"><div class="section-num">08</div><h2>Your rights</h2></div>
+    <p>You have the following controls:</p>
+    <ul>
+      <li><strong>Agree, decline or change your ad consent</strong> (EEA, UK, Switzerland) — Settings → Ads → Ad privacy choices in the app</li>
+      <li><strong>Opt out of personalised ads</strong> — decline in the consent message where it is shown, or use Android Settings as described in Section 03</li>
+      <li><strong>Go ad-free for 24 hours</strong> — optional, by watching one video in Settings → Ads</li>
+      <li><strong>Turn off usage statistics and crash reports</strong> — Settings → Privacy → Share usage data</li>
+      <li><strong>Turn off reminders</strong> — in the app's Settings or Android's notification settings</li>
+      <li><strong>Reset your Advertising ID</strong> — breaks any previously built ad interest profile</li>
+      <li><strong>Delete your data</strong> — delete entries in the app, clear the app's storage in Android settings, or uninstall the app</li>
+      <li><strong>Request Google data deletion</strong> — visit <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a> for data held by Google</li>
+      <li><strong>Contact us directly</strong> — we hold no personal data about you but will help with any question, access or deletion request</li>
+    </ul>
+  </div>
 
-<h2>Children's Privacy</h2>
-Electricity Bill Calculator is a household utility for adults and is not directed at children under 13. It is set up in AdMob as a general-audience app. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, please contact us at <a href="mailto:officialrjappstudio@gmail.com">officialrjappstudio@gmail.com</a>, and we will promptly address the issue.
+  <div class="section" id="changes">
+    <div class="section-header"><div class="section-num">09</div><h2>Policy changes</h2></div>
+    <p>We may update this privacy policy from time to time — for example, if we add a new ad format, a new analytics or advertising service, or change the ad network. When we do, the "Last updated" date at the top of this page will be revised.</p>
+    <p>For significant changes such as adding a new data-collecting SDK, we will provide advance notice via Play Store release notes before the update goes live. Bill figures in the app are estimates; your bill from your electricity company is final.</p>
+  </div>
 
-<h2> Changes to Privacy Policy </h2>
-We may update this Privacy Policy as the app changes. The current version is always on this page, with its effective date at the top, and changes take effect when they are posted. Please review this Privacy Policy periodically for changes.
+  <div class="section" id="contact">
+    <div class="section-header"><div class="section-num">10</div><h2>Contact us</h2></div>
+    <p>For any questions or concerns about this privacy policy:</p>
+    <div class="contact-card">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+      </div>
+      <div>
+        <h3>RJ App Studio</h3>
+        <p>Email: <a href="mailto:officialrjappstudio@gmail.com">officialrjappstudio@gmail.com</a></p>
+        <p style="margin-top:4px">We aim to respond to all enquiries within 48 hours.</p>
+      </div>
+    </div>
+  </div>
 
-<h2>Contact Us</h2>
-If you have any questions or concerns about this Privacy Policy or the practices of the app, please contact us at <a href="mailto:officialrjappstudio@gmail.com">officialrjappstudio@gmail.com</a>.
-<br />
-<p>Bill figures in the app are estimates; your bill from your electricity company is final. By using the app, you agree to this Privacy Policy.</p>
+  <hr>
+</div>
 
-<p>Thank you for using Electricity Bill Calculator!</p>
+<footer>
+  <div class="footer-logo">
+    <div class="dot"></div>
+    <span>Electricity Bill Calculator — RJ App Studio</span>
+  </div>
+  <p>Free app supported by Google AdMob advertising, with Google Firebase usage statistics and crash reports. Your readings, bills and amounts stay on your phone.</p>
+</footer>
 
 
   <p class="rj-more" style="text-align:center;margin:32px 0 24px;font-size:14px">Made by <a href="https://rjappstudio.in/">RJ App Studio</a> · <a href="https://rjappstudio.in/energy-tracker-electricity-calculator/">About this app</a></p>
