@@ -131,7 +131,7 @@
     <span>SIP &amp; EMI Calculator</span>
   </div>
   <h1>Privacy Policy</h1>
-  <p>Last updated: November 2026 &nbsp;·&nbsp; Effective immediately</p>
+  <p>Last updated: 30 November 2026 &nbsp;·&nbsp; Effective immediately</p>
 </header>
 
 <div class="top-banner">
@@ -194,6 +194,9 @@
       </ul>
       <p>Event data never includes any amount, rate, name or goal you typed.</p>
     </div>
+    <div class="card-block" style="margin-top:10px">
+      <p><strong>Data handled by Firebase Cloud Messaging (tips and updates).</strong> If you allow notifications, the app can receive occasional tips and app updates from us. To deliver them, Firebase gives this installation a registration token, a device identifier that is not your Advertising ID. It is used only to deliver these messages; it is not shared with advertisers and carries none of your figures. You can switch these messages off in Android's notification settings ("Tips and updates") and keep your plan reminders.</p>
+    </div>
   </div>
 
   <div class="section" id="admob">
@@ -202,11 +205,26 @@
     <div class="ad-format-grid">
       <div class="ad-format-card">
         <div class="label">Format</div>
+        <div class="name">Banner ads</div>
+        <div class="desc">A small strip at the bottom of the Saved plans screen. Never on Home or on any calculator.</div>
+      </div>
+      <div class="ad-format-card">
+        <div class="label">Format</div>
+        <div class="name">Native ads</div>
+        <div class="desc">A card marked "Ad" after a list, such as the calculator lists, your saved plans or a plan's monthly history. One ad per screen.</div>
+      </div>
+      <div class="ad-format-card">
+        <div class="label">Format</div>
         <div class="name">Interstitial ads</div>
-        <div class="desc">Full-screen ads shown occasionally at natural transition points, for example after saving or sharing. Always dismissible.</div>
+        <div class="desc">Occasionally, after you share a result or export a PDF. Never after saving a plan, never in your first two sessions, at most three a day. Always dismissible.</div>
+      </div>
+      <div class="ad-format-card">
+        <div class="label">Format</div>
+        <div class="name">Rewarded video (optional)</div>
+        <div class="desc">Only if you choose it: watch one video to switch off all other ads for 24 hours.</div>
       </div>
     </div>
-    <p>Ads in this app are requested as non-personalised. In the EEA, UK and Switzerland you are first asked for your consent through Google's consent message. Google's handling of this data is governed by its own privacy policy:</p>
+    <p>Ad requests from this app contain no keywords or content from your calculations or saved plans. In the EEA, UK and Switzerland, Google's consent message asks you first, before any ad is requested, and ads are personalised only if you agree. Elsewhere, Google may personalise ads using your Advertising ID unless you opt out in Android settings (below). Google's handling of this data is governed by its own privacy policy:</p>
     <div class="pill-row">
       <span class="pill">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2z"/><line x1="8" y1="6" x2="8" y2="8"/><line x1="8" y1="10" x2="8.01" y2="10"/></svg>
@@ -220,13 +238,16 @@
     <div class="info-block">
       <p><strong>To opt out of personalised ads on Android:</strong> Go to Settings → Google → Ads → Delete advertising ID (Android 12+), or toggle "Opt out of Ads Personalisation" on Android 11 and below. You will still see ads but they will not be targeted based on your interests.</p>
     </div>
+    <div class="info-block" style="margin-top:10px">
+      <p><strong>Ad-free pass:</strong> in Settings → Ads, or from the "Remove ads" link above a banner, you can choose to watch one rewarded video ad to switch off all other ads in the app for 24 hours. It is optional; nothing in the app requires it, and closing the video early earns nothing. The time the pass ends is stored on your phone.</p>
+    </div>
   </div>
 
   <div class="section" id="analytics">
     <div class="section-header"><div class="section-num">04</div><h2>Analytics &amp; your consent choice</h2></div>
     <p>We use <strong>Google Analytics for Firebase</strong> to learn which features are used and whether the app works well, so we can improve it. It is used for analytics only, and the Advertising ID is not collected by it.</p>
     <div class="info-block">
-      <p><strong>If you are in the EEA, the UK or Switzerland:</strong> when you first open the app, Google's consent message asks whether you agree to the use of your device information for the purposes shown, including analytics and advertising. <strong>Analytics stays off unless you agree.</strong> You can choose "Do not consent" and still use every feature. You can change your mind at any time in <strong>Settings → Ad privacy choices</strong>; if you withdraw, analytics stops and the identifier stored for this installation is reset.</p>
+      <p><strong>If you are in the EEA, the UK or Switzerland:</strong> when you first open the app, Google's consent message asks whether you agree to the use of your device information for the purposes shown, including analytics and advertising. <strong>Analytics stays off unless you agree.</strong> You can choose "Do not consent" and still use every feature. You can change your mind at any time in <strong>Settings → Ads → Ad privacy choices</strong>; if you withdraw, analytics stops and the identifier stored for this installation is reset.</p>
     </div>
     <p>In other regions, analytics runs by default and the consent message is not shown. You can stop it at any time by uninstalling the app or resetting your device identifiers.</p>
     <div class="pill-row">
@@ -247,6 +268,7 @@
       <li>Kept until you delete the plan or uninstall the app; uninstalling removes it</li>
       <li>Not included in analytics: events record only that an action happened, never the amounts</li>
     </ul>
+    <p>The app also keeps a few counters on your phone to limit ads: how many times it has been opened, when it last showed a full-screen ad, and when an ad-free pass ends. Deleting your saved plans does not reset them; uninstalling does.</p>
     <p>Optional <strong>monthly reminders</strong> are scheduled on your phone and send nothing anywhere. The optional <strong>fingerprint lock</strong> uses Android's built-in biometric prompt; we never receive or store your fingerprint. Images and PDFs you share are created on your phone and handed to the Android share sheet.</p>
   </div>
 
@@ -264,7 +286,7 @@
         <tbody>
           <tr style="border-bottom:1px solid var(--border)">
             <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">INTERNET</td>
-            <td style="padding:10px 0;color:var(--text-secondary)">Required by Google AdMob and Firebase to fetch ads and send anonymous usage statistics.</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Required by Google AdMob and Firebase to fetch ads, send anonymous usage statistics and receive tips and updates.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
             <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">ACCESS_NETWORK_STATE</td>
@@ -276,7 +298,7 @@
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
             <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">POST_NOTIFICATIONS</td>
-            <td style="padding:10px 0;color:var(--text-secondary)">Only if you turn on a monthly reminder; the app asks at that moment.</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">For monthly reminders and for tips and updates. The app asks when you turn on a reminder, or once after you save your first plan — never at launch.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
             <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">RECEIVE_BOOT_COMPLETED</td>
@@ -306,8 +328,10 @@
     <div class="section-header"><div class="section-num">08</div><h2>Your rights</h2></div>
     <p>You have the following controls:</p>
     <ul>
-      <li><strong>Agree, decline or change your consent</strong> (EEA, UK, Switzerland) — Settings → Ad privacy choices in the app</li>
-      <li><strong>Opt out of personalised ads</strong> — ads here are already non-personalised; you can also use Android Settings as described in Section 03</li>
+      <li><strong>Agree, decline or change your consent</strong> (EEA, UK, Switzerland) — Settings → Ads → Ad privacy choices in the app</li>
+      <li><strong>Opt out of personalised ads</strong> — decline in the consent message where it is shown, or use Android Settings as described in Section 03</li>
+      <li><strong>Go ad-free for 24 hours</strong> — optional, by watching one video in Settings → Ads</li>
+      <li><strong>Stop tips and updates</strong> — switch off "Tips and updates" in Android's notification settings for the app</li>
       <li><strong>Reset your Advertising ID</strong> — breaks any previously built ad interest profile</li>
       <li><strong>Delete your saved plans</strong> — delete them in the app, or uninstall the app</li>
       <li><strong>Request Google data deletion</strong> — visit <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a> for data held by Google</li>
