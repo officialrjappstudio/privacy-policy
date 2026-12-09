@@ -131,7 +131,7 @@
     <span>SIP &amp; EMI Calculator</span>
   </div>
   <h1>Privacy Policy</h1>
-  <p>Last updated: 30 November 2026 &nbsp;·&nbsp; Effective immediately</p>
+  <p>Last updated: 10 December 2026 &nbsp;·&nbsp; Effective immediately</p>
 </header>
 
 <div class="top-banner">
@@ -141,7 +141,7 @@
         <circle cx="8" cy="8" r="6"/><line x1="8" y1="5" x2="8" y2="8"/><line x1="8" y1="11" x2="8.01" y2="11"/>
       </svg>
     </div>
-    <p>This app is <strong>free and supported by ads</strong> via Google AdMob, and uses <strong>Google Analytics for Firebase</strong> to count how the app is used. <span>The amounts you enter and the plans you save never leave your phone. In the EEA, UK and Switzerland, analytics and ad personalisation run only if you agree.</span></p>
+    <p>This app is <strong>free and supported by ads</strong> via Google AdMob, and uses <strong>Google Analytics for Firebase</strong> to count how the app is used. <span>The amounts you enter and the plans you save are never sent to us. In the EEA, UK and Switzerland, analytics and ad personalisation run only if you agree.</span></p>
   </div>
 </div>
 
@@ -166,7 +166,7 @@
   <div class="section" id="overview">
     <div class="section-header"><div class="section-num">01</div><h2>Overview</h2></div>
     <p>RJ App Studio ("we", "our", "us") built SIP &amp; EMI Calculator as a free utility app. This page explains what information is handled when you use the app and who handles it.</p>
-    <p>The app is free and supported by advertising through Google AdMob, and uses Google Analytics for Firebase to measure how the app is used. Both are provided by Google and may collect certain device and usage information. All financial values you enter, and every plan you save, are stored and processed on your device only; we never collect or receive them, and neither does any advertiser.</p>
+    <p>The app is free and supported by advertising through Google AdMob, and uses Google Analytics for Firebase to measure how the app is used. Both are provided by Google and may collect certain device and usage information. All financial values you enter, and every plan you save, are processed and stored on your device; we never collect or receive them, and neither does any advertiser. Android's own backup may keep a copy in your Google account (see Section 05).</p>
   </div>
 
   <div class="section" id="data-collected">
@@ -195,7 +195,7 @@
       <p>Event data never includes any amount, rate, name or goal you typed.</p>
     </div>
     <div class="card-block" style="margin-top:10px">
-      <p><strong>Data handled by Firebase Cloud Messaging (tips and updates).</strong> If you allow notifications, the app can receive occasional tips and app updates from us. To deliver them, Firebase gives this installation a registration token, a device identifier that is not your Advertising ID. It is used only to deliver these messages; it is not shared with advertisers and carries none of your figures. You can switch these messages off in Android's notification settings ("Tips and updates") and keep your plan reminders.</p>
+      <p><strong>Data handled by Firebase Cloud Messaging (tips and updates).</strong> The app registers with Firebase Cloud Messaging when it starts, and Firebase gives this installation a registration token, a device identifier that is not your Advertising ID. If you allow notifications, the app can show occasional tips and app updates from us. The token is used only to deliver these messages; it is not shared with advertisers and carries none of your figures. You can switch these messages off in Android's notification settings ("Tips and updates") and keep your plan reminders.</p>
     </div>
   </div>
 
@@ -262,13 +262,14 @@
 
   <div class="section" id="your-inputs">
     <div class="section-header"><div class="section-num">05</div><h2>Your financial inputs and saved plans</h2></div>
-    <p>Every value you enter — loan amounts, interest rates, investment figures, or any other number — is calculated <strong>on your device</strong>. If you choose <strong>Save plan</strong>, the plan (its name, goal, the figures you entered and any contributions, balances or prepayments you record) is stored <strong>only in the app's private storage on your phone</strong>. It is:</p>
+    <p>Every value you enter — loan amounts, interest rates, investment figures, or any other number — is calculated <strong>on your device</strong>. If you choose <strong>Save plan</strong>, the plan (its name, goal, the figures you entered and any contributions, balances or prepayments you record) is stored <strong>in the app's private storage on your phone</strong>. It is:</p>
     <ul>
       <li>Never sent to us (we operate no servers) and never accessible to Google AdMob, Firebase or any advertiser</li>
-      <li>Kept until you delete the plan or uninstall the app; uninstalling removes it</li>
+      <li>Kept until you delete the plan or uninstall the app; uninstalling removes it from your phone</li>
       <li>Not included in analytics: events record only that an action happened, never the amounts</li>
     </ul>
-    <p>The app also keeps a few counters on your phone to limit ads: how many times it has been opened, when it last showed a full-screen ad, and when an ad-free pass ends. Deleting your saved plans does not reset them; uninstalling does.</p>
+    <p><strong>Android backup:</strong> if backup is turned on for your phone, Android may include your saved plans and app settings in your own Google account backup, and restore them when you reinstall the app or set up a new phone. We cannot see that backup. You can turn it off in your phone's settings.</p>
+    <p>The app also keeps a few counters on your phone to limit ads: how many times it has been opened, when it last showed a full-screen ad, and when an ad-free pass ends. Deleting your saved plans does not reset them; uninstalling does, unless Android restores them from a backup.</p>
     <p>Optional <strong>monthly reminders</strong> are scheduled on your phone and send nothing anywhere. The optional <strong>fingerprint lock</strong> uses Android's built-in biometric prompt; we never receive or store your fingerprint. Images and PDFs you share are created on your phone and handed to the Android share sheet.</p>
   </div>
 
@@ -285,32 +286,56 @@
         </thead>
         <tbody>
           <tr style="border-bottom:1px solid var(--border)">
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">INTERNET</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">INTERNET</td>
             <td style="padding:10px 0;color:var(--text-secondary)">Required by Google AdMob and Firebase to fetch ads, send anonymous usage statistics and receive tips and updates.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">ACCESS_NETWORK_STATE</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">ACCESS_NETWORK_STATE</td>
             <td style="padding:10px 0;color:var(--text-secondary)">Lets the ads and analytics libraries check connectivity first.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">com.google.android.gms.permission.AD_ID</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">com.google.android.gms.permission.AD_ID</td>
             <td style="padding:10px 0;color:var(--text-secondary)">Declared by the Google ads library; lets AdMob read the Advertising ID for ads.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">POST_NOTIFICATIONS</td>
-            <td style="padding:10px 0;color:var(--text-secondary)">For monthly reminders and for tips and updates. The app asks when you turn on a reminder, or once after you save your first plan — never at launch.</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">POST_NOTIFICATIONS</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">For monthly reminders and for tips and updates. The app asks when you turn on a reminder, or once after you save your first plan. After an app update it may also invite you to turn notifications on; Android's permission prompt appears only if you agree.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">RECEIVE_BOOT_COMPLETED</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">RECEIVE_BOOT_COMPLETED</td>
             <td style="padding:10px 0;color:var(--text-secondary)">Restores your reminders after the phone restarts.</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border)">
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">USE_BIOMETRIC</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">USE_BIOMETRIC</td>
             <td style="padding:10px 0;color:var(--text-secondary)">Only for the optional fingerprint lock.</td>
           </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">VIBRATE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">A gentle vibration when you drag sliders (you can turn it off in Settings), and with notifications.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">USE_FINGERPRINT</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">The older form of USE_BIOMETRIC, for the fingerprint lock on older Android versions.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">com.google.android.c2dm.permission.RECEIVE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Receives tips and updates through Firebase Cloud Messaging.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">WAKE_LOCK</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Added by Google's libraries so they can finish short background tasks, such as receiving a message.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">FOREGROUND_SERVICE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Added by an Android background-task library that comes with Google's libraries.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border)">
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">ACCESS_ADSERVICES_AD_ID,<br>ACCESS_ADSERVICES_ATTRIBUTION,<br>ACCESS_ADSERVICES_TOPICS</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Android's own advertising features, used by Google's libraries to show and measure ads.</td>
+          </tr>
           <tr>
-            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px">VIBRATE</td>
-            <td style="padding:10px 0;color:var(--text-secondary)">Notification vibration for reminders.</td>
+            <td style="padding:10px 0;color:var(--text-secondary);font-family:monospace;font-size:13px;overflow-wrap:anywhere;width:48%;padding-right:12px;vertical-align:top">com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</td>
+            <td style="padding:10px 0;color:var(--text-secondary)">Lets Google Analytics see how you reached the app on the Play Store.</td>
           </tr>
         </tbody>
       </table>
@@ -333,7 +358,7 @@
       <li><strong>Go ad-free for 24 hours</strong> — optional, by watching one video in Settings → Ads</li>
       <li><strong>Stop tips and updates</strong> — switch off "Tips and updates" in Android's notification settings for the app</li>
       <li><strong>Reset your Advertising ID</strong> — breaks any previously built ad interest profile</li>
-      <li><strong>Delete your saved plans</strong> — delete them in the app, or uninstall the app</li>
+      <li><strong>Delete your saved plans</strong> — delete them in the app, or uninstall the app. Any copy in your phone's backup is managed from your Google account</li>
       <li><strong>Request Google data deletion</strong> — visit <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a> for data held by Google</li>
       <li><strong>Contact us directly</strong> — we hold no personal data about you but will help with any question, access or deletion request</li>
     </ul>
@@ -371,7 +396,7 @@
     <div class="dot"></div>
     <span>SIP &amp; EMI Calculator — RJ App Studio</span>
   </div>
-  <p>Free app supported by Google AdMob advertising, with Google Analytics for Firebase usage statistics. Your financial inputs and saved plans stay on your phone.</p>
+  <p>Free app supported by Google AdMob advertising, with Google Analytics for Firebase usage statistics. Your financial inputs and saved plans are never sent to us.</p>
 </footer>
 
 
