@@ -144,7 +144,7 @@
   <span class="hero-icon">🎲</span>
   <h1>Privacy Policy</h1>
   <p>Snakes &amp; Ladders: Saanp Seedi</p>
-  <span class="badge">Effective date: October 6, 2026</span>
+  <span class="badge">Effective date: December 17, 2026</span>
 </div>
 
 <!-- ══ Content ══ -->
@@ -160,7 +160,7 @@
     <div class="summary-card blue">
       <span class="sc-icon">📡</span>
       <div class="sc-title">Internet Required</div>
-      <div class="sc-val">No (only for ads)</div>
+      <div class="sc-val">No (only for online play and ads)</div>
     </div>
     <div class="summary-card purple">
       <span class="sc-icon">👤</span>
@@ -170,7 +170,7 @@
     <div class="summary-card amber">
       <span class="sc-icon">📢</span>
       <div class="sc-title">Ads</div>
-      <div class="sc-val">Optional rewarded ads + occasional ad between games</div>
+      <div class="sc-val">Optional rewarded ads + ad cards on quiet screens</div>
     </div>
   </div>
 
@@ -186,19 +186,19 @@
       Android device, why, and the choices you have.
     </p>
     <p>
-      The game itself works offline and needs no account. The app includes these Google services:
-      <strong>Google AdMob</strong>, which shows ads: optional rewarded ads you choose to watch (for
-      example, “watch an ad to unlock a board for 24 hours”), and an occasional full-screen ad
-      between games; <strong>Google Analytics for Firebase</strong>, which tells us how the game is
-      used so we can improve it; and <strong>Firebase Crashlytics</strong>, which reports crashes
-      and errors so we can fix them. These services collect limited device and usage information,
-      described below.
+      Local races and dice puzzles work offline and need no account. Online rooms connect to our
+      game server. The app includes these Google services: <strong>Google AdMob</strong>, which
+      shows ads: optional rewarded ads you choose to watch (for example, “watch an ad to unlock a
+      table now”) and native ad cards on quiet screens such as the results, rules and puzzle list
+      (never during a race or a puzzle); <strong>Google Analytics for Firebase</strong>, which tells
+      us how the game is used so we can improve it; and <strong>Google Play In-App Review</strong>,
+      which may occasionally invite you to rate the game.
     </p>
     <div class="highlight-box green">
       <p>✅ Short version: we never ask for your name, email or phone number. Your games, stats,
-         streak and awards are saved only on your device. Google collects limited device and usage
-         data to show ads, report crashes and produce anonymous usage statistics. The app sells
-         nothing and takes no payments.</p>
+         awards and player names are saved only on your device. Online play uses a random player ID,
+         not your identity. Google collects limited device and usage data to show ads and produce
+         anonymous usage statistics. The app sells nothing and takes no payments.</p>
     </div>
   </div>
 
@@ -209,8 +209,8 @@
       <h2>2. Information Collected</h2>
     </div>
     <p>
-      RJ App Studio does not run its own servers and does not receive your personal information
-      directly. The Google services in the app collect the following:
+      RJ App Studio does not receive your name, email or other personal details. Our online game
+      server and the Google services in the app handle the following:
     </p>
     <table>
       <thead>
@@ -239,17 +239,27 @@
         <tr>
           <td>Device identifiers</td>
           <td><span class="badge-na">YES (Google)</span></td>
-          <td>Advertising ID, app set ID, an app instance ID and a Crashlytics installation ID, used by AdMob, Google Analytics and Crashlytics</td>
+          <td>Advertising ID, app set ID and an app instance ID, used by AdMob and Google Analytics</td>
         </tr>
         <tr>
           <td>App usage</td>
           <td><span class="badge-na">YES (Google)</span></td>
-          <td>Events such as app opens, games started and finished, boards unlocked, ads viewed, daily streak days and awards earned</td>
+          <td>Events such as races started and finished, puzzles solved, online rooms created or joined, settings changed and ads viewed</td>
         </tr>
         <tr>
           <td>Diagnostics</td>
           <td><span class="badge-na">YES (Google)</span></td>
-          <td>Crash reports and app performance information, collected by Firebase Crashlytics and the AdMob SDK</td>
+          <td>Ad performance and error information collected by the AdMob SDK</td>
+        </tr>
+        <tr>
+          <td>Online play</td>
+          <td><span class="badge-na">ONLY WHEN YOU PLAY ONLINE</span></td>
+          <td>Our game server receives a random player ID created on your device, the room code, the board, and your game actions (ready, dice rolls). Your IP address is seen by the server to connect you. Rooms live in the server’s temporary memory and are discarded after the match ends</td>
+        </tr>
+        <tr>
+          <td>Your age (online rooms)</td>
+          <td><span class="badge-na">ON DEVICE ONLY</span></td>
+          <td>The age you enter before online play is checked and kept on your device; it is never sent anywhere</td>
         </tr>
         <tr>
           <td>Camera / Microphone / Contacts</td>
@@ -264,7 +274,7 @@
         <tr>
           <td>Player names &amp; saved games</td>
           <td><span class="badge-na">ON DEVICE ONLY</span></td>
-          <td>Stored in the app’s local storage so you can resume a game; never sent anywhere</td>
+          <td>Stored in the app’s private storage so you can resume and rematch; never sent anywhere</td>
         </tr>
       </tbody>
     </table>
@@ -277,12 +287,10 @@
       <h2>3. App Permissions</h2>
     </div>
     <p>
-      The app asks for one optional runtime permission: <strong>notifications</strong>, used only
-      for the daily streak reminder. It is requested once you have a streak worth keeping, you can
-      refuse it, and you can switch the reminder off at any time in Settings — the game is fully
-      playable either way. The app also declares these standard permissions, which Android grants
-      automatically: <strong>Internet</strong> and <strong>network state</strong> (to load ads),
-      and <strong>Advertising ID</strong> (used by AdMob and Google Analytics).
+      The app asks for no runtime permissions. It declares these standard permissions, which
+      Android grants automatically: <strong>Internet</strong> and <strong>network state</strong>
+      (for online rooms and ads), <strong>vibration</strong> (dice and move feedback, which you can
+      switch off) and <strong>Advertising ID</strong> (used by AdMob and Google Analytics).
       It does not access storage, camera, microphone, contacts or your precise location.
     </p>
   </div>
@@ -294,14 +302,16 @@
       <h2>4. Internet &amp; Network Access</h2>
     </div>
     <p>
-      You can play without an internet connection. When your device is online, the app
-      connects to Google’s servers to load ads and to send usage statistics and crash reports.
+      You can play local races and puzzles without an internet connection. When your device is
+      online, the app connects to Google’s servers to load ads and send usage statistics, and to our
+      game server only when you open online rooms.
     </p>
     <ul>
       <li>No cloud saves or sync: your games stay on your device.</li>
-      <li>Rewarded ads are only shown when you choose to watch one. A full-screen ad may also
-        appear between games, never during one: at most once every three finished games, and
-        not at all during your first few games.</li>
+      <li>Rewarded ads are only shown when you choose to watch one. Native ad cards appear only on
+        quiet screens, are clearly labelled “Ad”, and are never shown during a race or a puzzle or in
+        your first session.</li>
+      <li>Sharing a result uses Android’s share sheet and only sends the picture you choose to share.</li>
       <li>No social network SDKs are integrated.</li>
     </ul>
   </div>
@@ -313,27 +323,24 @@
       <h2>5. Third-Party Services</h2>
     </div>
     <p>
-      <strong>Google AdMob</strong> serves the optional rewarded ads and the occasional
-      between-games ad. Ad content is limited to
-      family-appropriate ratings. In the EEA, UK and Switzerland you are asked for consent before
-      personalised ads are shown, and you can change your choice at any time with
-      <strong>Privacy options</strong> on the game’s main screen. Learn more in
+      <strong>Google AdMob</strong> serves the optional rewarded ads and the native ad cards. Ad
+      content is limited to ads rated for teens and younger audiences. In the EEA, UK and
+      Switzerland you are asked for consent before ads are shown, and you can change your choice at
+      any time with <strong>Privacy options</strong> in the game’s Workshop screen. Learn more in
       <a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses information from apps that use its services</a>.
     </p>
     <p>
       <strong>Google Analytics for Firebase</strong> gives us aggregated statistics such as how
-      many games are played. We use it only to improve the game. See the
+      many races are played. We use it only to improve the game. See the
       <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase privacy information</a>.
     </p>
     <p>
-      <strong>Firebase Crashlytics</strong> sends us a report when the app crashes or hits an
-      error, including the device model, operating system version and a stack trace. We use it only
-      to find and fix bugs. See the
-      <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase privacy information</a>.
+      <strong>Google Play In-App Review</strong> may show Google Play’s rating card after a happy
+      moment, such as winning a race. Any rating you give goes to Google Play, not to us.
     </p>
     <p>
-      The app is built with <strong>Capacitor</strong>, an open-source framework that does not
-      collect data on its own. Google’s own
+      Our <strong>online game server</strong> runs with a cloud hosting provider and only handles
+      the online play data described above. Google’s own
       <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>
       applies to data collected by Google services and by Google Play.
     </p>
@@ -347,8 +354,8 @@
     </div>
     <p>
       Snakes &amp; Ladders: Saanp Seedi is intended for a general audience aged <strong>13 and over</strong>.
-      We do not knowingly collect personal information from children under 13. Ads in the app
-      are limited to content rated suitable for general and family audiences.
+      We do not knowingly collect personal information from children under 13. Online rooms are
+      open only to players who enter an adult age; younger players keep all local play.
     </p>
     <p>
       If you believe a child under 13 has used the app and want data associated with their
@@ -364,8 +371,9 @@
       <h2>7. Data Security</h2>
     </div>
     <p>
-      Data sent to Google services is encrypted in transit. Saved games and player names stay in
-      the app’s private storage on your device, which other apps cannot read.
+      Data sent to Google services and to our game server is encrypted in transit (HTTPS). Saved
+      games and player names stay in the app’s private storage on your device, which other apps
+      cannot read.
     </p>
     <p>
       The app is signed with a developer certificate to ensure integrity and authenticity when
@@ -380,8 +388,9 @@
       <h2>8. Data Retention</h2>
     </div>
     <p>
-      Saved games, stats, streaks, awards and board unlocks stay on your device until you clear the
-      app’s data or uninstall it. Google keeps usage statistics according to its own retention
+      Saved games, stats, awards, player names and table unlocks stay on your device until you clear
+      the app’s data or uninstall it. Online rooms are kept only in the game server’s memory and are
+      discarded after the match ends. Google keeps usage statistics according to its own retention
       settings (for Google Analytics, event-level data is kept for 2 months by default), and
       advertising data according to Google’s policies.
     </p>
@@ -395,8 +404,8 @@
     </div>
     <ul>
       <li>Reset or delete your Advertising ID in Android <em>Settings → Privacy → Ads</em>.</li>
-      <li>In the EEA, UK and Switzerland, change your ad consent with <strong>Privacy options</strong> on the main screen.</li>
-      <li>Switch off the daily streak reminder in the app’s <strong>Settings</strong>, or in Android’s notification settings.</li>
+      <li>In the EEA, UK and Switzerland, change your ad consent with <strong>Privacy options</strong> in the Workshop screen.</li>
+      <li>Play offline: local races and puzzles never use our game server.</li>
       <li>Delete your saved games and stats by clearing the app’s data or uninstalling the app.</li>
     </ul>
     <p>
@@ -423,6 +432,7 @@
         <tr><th>Version</th><th>Date</th><th>Summary</th></tr>
       </thead>
       <tbody>
+        <tr><td>2.0</td><td>December 17, 2026</td><td>New game version: online rooms on our game server (random player ID, room data), native ad cards on quiet screens, Google Play In-App Review and result sharing. Removed the between-games ad, crash reporting and the streak reminder notification</td></tr>
         <tr><td>1.2</td><td>October 6, 2026</td><td>Added crash reporting (Firebase Crashlytics), a between-games interstitial ad, and an optional streak reminder notification</td></tr>
         <tr><td>1.1</td><td>September 26, 2026</td><td>Added optional rewarded ads (Google AdMob), usage statistics (Google Analytics for Firebase) and on-device saved games</td></tr>
         <tr><td>1.0</td><td>May 29, 2026</td><td>Initial policy — no data collected</td></tr>
@@ -436,7 +446,7 @@
     <p>
       Have questions about this Privacy Policy? We're happy to help.
     </p>
-    <a href="mailto:officialrjappstudio@gmail.com">officialrjappstudio@gmail.com</a>
+    <a href="mailto:contact@rjappstudio.in">contact@rjappstudio.in</a>
   </div>
 
   <!-- App info strip -->
@@ -452,7 +462,7 @@
 
 <footer>
   <p>© 2026 <strong>RJ App Studio</strong>. All rights reserved.</p>
-  <p style="margin-top:4px;">This privacy policy was last updated on <strong>October 6, 2026</strong>.</p>
+  <p style="margin-top:4px;">This privacy policy was last updated on <strong>December 17, 2026</strong>.</p>
 </footer>
 
 </body>
