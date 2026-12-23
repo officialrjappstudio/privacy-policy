@@ -68,32 +68,33 @@
   <main>
     <article>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: December 4, 2026</p>
+      <p class="meta">Last updated: December 23, 2026</p>
       <p><strong>ParcelHero City Dash</strong> (<code>in.rjappstudio.parcelherocitydash</code>) is published by RJ App Studio.</p>
 
       <h2>What the app does</h2>
-      <p>This app is an endless runner game in which the player controls a parcel courier running through a city, dodging obstacles and traffic and delivering parcels. It does not require creating an account with RJ App Studio or giving any personal information to play, and the game itself can be played offline. Ads, the world ranking and the analytics described below need an internet connection, and they are only used by players aged 13 and over.</p>
+      <p>This app is an endless runner game in which the player controls a parcel courier running through a city, dodging obstacles and traffic and delivering parcels. It does not require creating an account with RJ App Studio or giving any personal information to play, and the game itself can be played offline. Ads, the world ranking and the analytics described below need an internet connection.</p>
 
-      <h2>Age screen</h2>
-      <p>The game is made for a mixed audience, including children. On the first launch it asks &ldquo;How old are you?&rdquo; on a neutral screen: nothing is chosen in advance and nothing hints at which answer changes anything. The app keeps only which group the answer falls in (under 13, or 13 and over) in its save file on the device. The age itself and the birth date are never stored and never sent anywhere.</p>
-      <p><strong>Under 13, and before the question is answered</strong>, the game runs in child mode:</p>
+      <h2>Who the game is for</h2>
+      <p>The game is made for players aged 13 and over. It is not made for children under 13, and we do not knowingly collect personal information from them.</p>
+      <p><strong>Older versions (up to 0.3.1)</strong> asked &ldquo;How old are you?&rdquo; on the first launch and kept only the group the answer fell in (under 13, or 13 and over) in the save file on the device, never the age itself. Newer versions do not ask. A save that was marked under 13 stays in <strong>child mode</strong> after an update:</p>
       <ul>
-        <li>No ads of any kind. The ads SDK is not started, so no ad request and no advertising identifier leaves the device.</li>
-        <li>No analytics and no crash reports. Both are switched off from the moment the app is installed.</li>
+        <li>No ads of any kind. The ads SDK is not started.</li>
+        <li>No analytics and no crash reports.</li>
         <li>No world ranking upload, no display name, no Google sign-in and no sharing. The ranking screen shows the player's own scores only, kept on the device.</li>
       </ul>
-      <p>In child mode the app sends no personal information and no device identifiers to RJ App Studio or to anyone else. Everything stays in the save file on the device. The sections below apply only to players who answer 13 or over.</p>
+      <p>The sections below describe the game outside child mode.</p>
 
-      <h2>Advertising (13 and over)</h2>
+      <h2>Advertising</h2>
       <p>The app uses the Google Mobile Ads SDK (AdMob) to show <strong>rewarded video ads only &mdash; never banner, interstitial or app-open ads</strong>. A rewarded ad is shown only when the player chooses to watch one, by pressing a clearly labelled button (for example &ldquo;Second Chance&rdquo; after a run ends, or a bonus offer). No ad is ever shown without the player opting in.</p>
       <p>Google and its partners may process device and network information (such as the advertising identifier, IP address, approximate location derived from that IP address, and general device characteristics) in order to deliver ads, prevent fraud, measure ad performance and maintain the ads service. This approximate location is coarse (roughly city level), is used only to serve and measure ads, and is not precise or GPS location. Depending on the player's region and their device settings, these ads may be personalised.</p>
       <ul>
         <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
         <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
       </ul>
+      <p>In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks for the player's choice before any ad is requested. The choice can be changed later in the game under Settings, &ldquo;Ad choices&rdquo;.</p>
       <p>Players can limit ad personalisation at any time using the advertising settings on their own device (on Android: Settings &rarr; Privacy &rarr; Ads).</p>
 
-      <h2>World ranking (13 and over)</h2>
+      <h2>World ranking</h2>
       <p>The world ranking is kept in Google Cloud Firestore, a Google Firebase service that stores the data for RJ App Studio. There is no login: on first use the app gets a hidden, random Firebase account id for the device. With it the app sends the player's best runs (score, distance, run time, coins and score multiplier), their display name and their country. Other players see the display name, the country and the scores on the ranking.</p>
       <ul>
         <li><strong>Display name.</strong> The game suggests a made-up name; the player may keep it or type their own. Some names are refused. Please do not use your real full name.</li>
@@ -102,8 +103,8 @@
       <p><strong>Save my progress (optional).</strong> A player may choose to sign in with Google so that their ranking entry and progress follow them to a new phone. Google then gives the app a sign-in token for the chosen Google account, which Firebase Authentication uses to link the game account to it; Firebase keeps the account's email address with that link. The app itself does not read or use the email address. With a linked account, the app also saves the player's progress online (best score and distance, runs, coins, upgrades, the outfits owned and chosen, the display name and avatar) so it can be restored later.</p>
       <p>See <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</p>
 
-      <h2>Analytics and crash reports (13 and over)</h2>
-      <p>The app uses Google Analytics for Firebase and Firebase Crashlytics to understand how the game is played and to find and fix crashes. Both are off when the app is installed and are switched on only after the player answers the age screen with 13 or over. They collect:</p>
+      <h2>Analytics and crash reports</h2>
+      <p>The app uses Google Analytics for Firebase and Firebase Crashlytics to understand how the game is played and to find and fix crashes. Both start when the game is opened. Where Google's consent form is shown, analytics starts only if the player agrees. In versions up to 0.3.1 both start only after the player answers the age screen with 13 or over. They collect:</p>
       <ul>
         <li><strong>App activity</strong> &mdash; for example runs started and ended, distance, score, coins, parcels delivered, which screens were opened, and whether a rewarded ad was offered and taken.</li>
         <li><strong>App information and performance</strong> &mdash; crash logs and diagnostics such as app version, device model, operating system version, language and country.</li>
@@ -111,14 +112,17 @@
       </ul>
       <p>This data is sent to Google, which processes it for RJ App Studio as a service provider, encrypted in transit. RJ App Studio uses it only to improve the game and its stability, and does not sell it. It does not include the player's email address, contacts or photos.</p>
 
-      <h2>Sharing a score (13 and over)</h2>
+      <h2>Sharing a score</h2>
       <p>After a new best score, the player can press Share. This opens Android's own share sheet with a short text (the score and a link to the game on Google Play). The player chooses where to send it; the app receives nothing back.</p>
+
+      <h2>Rating the game</h2>
+      <p>The game may ask Google Play to show its own rating card. Google Play decides whether it appears and handles any rating or review under the player's Google account. The game is not told whether the player rated or what they wrote.</p>
 
       <h2>In-app purchases</h2>
       <p>This app does not offer any in-app purchases or subscriptions. Coins collected in the game are an in-game score only; they have no real-world value, cannot be bought, and cannot be exchanged for anything outside the game.</p>
 
       <h2>Data on the device</h2>
-      <p>The app stores a save file in its own private storage on the device. It holds the age group answer (not the age), the display name and avatar, scores and runs, coins, parcels delivered, upgrades, outfits, missions and daily rewards, and sound and music settings. The file is deleted when the app is uninstalled. Only the items described in the sections above, and only for players aged 13 and over, are ever sent anywhere.</p>
+      <p>The app stores a save file in its own private storage on the device. It holds the display name and avatar, scores and runs, coins, parcels delivered, upgrades, outfits, missions and daily rewards, and sound and music settings, and in older installs the age group answer (not the age). The file is deleted when the app is uninstalled. Only the items described in the sections above are ever sent anywhere, and nothing in child mode.</p>
 
       <h2 id="delete">Deleting your data</h2>
       <p>To delete the data ParcelHero City Dash (by RJ App Studio) has sent from your phone:</p>
@@ -127,14 +131,14 @@
         <li>Email <a href="mailto:contact@rjappstudio.in?subject=ParcelHero%20City%20Dash%20data%20deletion">contact@rjappstudio.in</a> with the subject &ldquo;ParcelHero City Dash data deletion&rdquo;, and give that display name and country.</li>
         <li>We delete your world ranking entries (score, distance, run time, coins, multiplier, display name, country), your saved progress and your game account, including its link to a Google account if you used &ldquo;Save my progress&rdquo;. We reply when it is done.</li>
       </ol>
-      <p>Analytics and crash report data are not linked to your ranking entry or your name, so they cannot be picked out and are not deleted on request; Google deletes them automatically when their retention period ends (at most 14 months). Nothing else is kept. Uninstalling the app deletes everything stored on the device. Players under 13 never send any data, so there is nothing to delete for them beyond uninstalling.</p>
+      <p>Analytics and crash report data are not linked to your ranking entry or your name, so they cannot be picked out and are not deleted on request; Google deletes them automatically when their retention period ends (at most 14 months). Nothing else is kept. Uninstalling the app deletes everything stored on the device. A game in child mode never sends any data, so there is nothing to delete for it beyond uninstalling.</p>
 
       <h2>External links</h2>
-      <p>The app does not open external links or web pages during gameplay, other than the ad content served by the Google Mobile Ads SDK when a player aged 13 or over chooses to watch a rewarded ad.</p>
+      <p>The app does not open external links or web pages during gameplay, other than the ad content served by the Google Mobile Ads SDK when a player chooses to watch a rewarded ad, and Google's consent form where it is shown.</p>
 
       <h2>What the app does not do</h2>
       <ul>
-        <li>No account registration with RJ App Studio (the only sign-in is the optional Google sign-in described above, for players aged 13 and over)</li>
+        <li>No account registration with RJ App Studio (the only sign-in is the optional Google sign-in described above)</li>
         <li>No chat, messages or user-generated content beyond the display name on the ranking</li>
         <li>No collection of photos, contacts, precise location or other personal information by RJ App Studio</li>
         <li>No biometric data collection</li>
@@ -143,8 +147,8 @@
       </ul>
 
       <h2>Children's privacy</h2>
-      <p>The Google Play target audience of this app includes children aged 9 to 12 as well as teens and adults, so it follows Google Play&rsquo;s Families policy. Players under 13 use child mode (see &ldquo;Age screen&rdquo; above): no ads, no analytics, no crash reports, no ranking upload, no sign-in and no sharing, and no personal information or device identifiers are collected from them. This follows Google Play's Families policy and children's privacy laws such as the US Children's Online Privacy Protection Act (COPPA) and the EU General Data Protection Regulation (GDPR).</p>
-      <p>Parents or guardians who have a question, or who believe their child's information was sent by mistake, can contact us at the address below and we will delete it.</p>
+      <p>The game is for players aged 13 and over and is not directed at children under 13. We do not knowingly collect personal information from children under 13. Installs marked under 13 by an older version stay in child mode (see &ldquo;Who the game is for&rdquo; above) and send nothing.</p>
+      <p>Parents or guardians who have a question, or who believe their child's information was sent to us, can contact us at the address below and we will delete it.</p>
 
       <h2>Changes to this policy</h2>
       <p>If this policy changes, the revised version will be published on this page with a new &ldquo;last updated&rdquo; date.</p>
