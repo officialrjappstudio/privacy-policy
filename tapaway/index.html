@@ -232,7 +232,7 @@
       <div class="banner-icon">🛡️</div>
       <div class="banner-body">
         <strong>No account, no personal details.</strong>
-        <p>Tapaway needs no sign-up and never asks for your real name, email or phone number. Your progress is saved on your phone.</p>
+        <p>Tapaway needs no sign-up and never asks for your real name, email or phone number. Your progress is saved on your phone. The World Ranking is optional and uses a made-up nickname.</p>
       </div>
     </div>
 
@@ -240,7 +240,7 @@
     <section>
       <h2><span class="icon">📋</span> Overview</h2>
       <p>This Privacy Policy describes how the Tapaway app ("App", "we", "us") handles information when you use our Android application. We are committed to protecting your privacy and being transparent about our practices.</p>
-      <p>Tapaway is a puzzle game: you pull threads off the board to finish stitched pictures. You can play without an internet connection and without any account. When you are online, the App uses the internet for ads, anonymous usage statistics, crash reports, game settings and Google Play Games, as described below.</p>
+      <p>Tapaway is a puzzle game: you pull threads off the board to finish stitched pictures. You can play without an internet connection and without any account. When you are online, the App uses the internet for ads, anonymous usage statistics, crash reports, game settings, the World Ranking and Google Play Games, as described below.</p>
     </section>
 
     <!-- 2. Data We Do NOT Collect -->
@@ -263,9 +263,24 @@
       <ul>
         <li>Your progress: the next level, the stars of each level, your coins, your hints, your best combo and win streak</li>
         <li>Your profile: the name you may type, the picture, thread and hoop you choose, and your badges. The name stays on your phone</li>
+        <li>If you join the World Ranking: your ranking nickname and a random player key</li>
         <li>Your settings (sound, music, vibration)</li>
       </ul>
       <p>If Android backup is turned on for your Google account, Android may include this file in your device backup, so your progress comes back when you reinstall the App or move to a new phone. This is controlled by Android and your Google account settings, not by us. The data is deleted from your device when you uninstall the App or clear its data.</p>
+    </section>
+
+    <!-- World Ranking -->
+    <section id="world-ranking">
+      <h2><span class="icon">🏔️</span> World Ranking (Optional)</h2>
+      <p>You can look at the World Ranking without joining it. Nothing about you is added to it until you tap <strong>Join</strong>. The nickname is made by the App (for example "Golden Thimble 482"); you cannot type your own name.</p>
+      <p>If you join, we store the following with Google Firebase (Cloud Firestore and Firebase Authentication):</p>
+      <ul>
+        <li>Your ranking nickname, and the picture, thread, hoop and title you chose</li>
+        <li>Your star, level and badge numbers, your stars of this week, and when they were last updated</li>
+        <li>A random player key, so that only your phone can change your row. It is not linked to your name, email or phone number</li>
+      </ul>
+      <p>Everyone who opens the ranking can see the nickname, the picture and the numbers. They are used only for the ranking. To protect the service, Google also processes the IP address your phone connects from.</p>
+      <p>We keep this until you leave the ranking or ask us to delete it. Players who stop playing are no longer shown after some time.</p>
     </section>
 
     <!-- 4. Advertising -->
@@ -285,6 +300,7 @@
         <li><strong>Google Analytics for Firebase</strong> &mdash; anonymous usage statistics (for example: a level was started, finished or lost, a hint was used, an ad was shown), together with an app-instance identifier, the advertising identifier and general device information. We use it only to see which parts of the App are used and to improve them. Where consent is required, nothing is sent until you consent.</li>
         <li><strong>Firebase Crashlytics</strong> &mdash; if the App crashes, a crash report is sent: what the App was doing, the device model, the Android version and a crash identifier. It contains no personal details and is used only to fix the problem.</li>
         <li><strong>Firebase Remote Config</strong> &mdash; the App downloads game settings so we can tune the game without an update. This uses a Firebase installation identifier and sends no personal details.</li>
+        <li><strong>Cloud Firestore and Firebase Authentication</strong> &mdash; keep the World Ranking, only for players who join it, as described above.</li>
         <li><strong>Google Play Games Services</strong> &mdash; leaderboards and achievements. Play Games may sign you in with your Play Games profile; your scores and achievements are then stored by Google with that profile, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. With your scores the App also sends the picture, thread, hoop and title you chose and your star, level and badge numbers; other players can see them on the leaderboards. You can manage your Play Games profile and its visibility in the Google Play Games settings.</li>
       </ul>
       <p>See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. The App does not use social login, and nothing it collects is sold.</p>
@@ -297,9 +313,11 @@
     </section>
 
     <!-- 7. Your Choices -->
-    <section>
+    <section id="delete-data">
       <h2><span class="icon">🗑️</span> Your Choices &amp; Deleting Your Data</h2>
       <ul>
+        <li><strong>To leave the World Ranking:</strong> in Tapaway open your profile, tap the pencil, tap your ranking nickname, then tap <strong>Leave the ranking</strong> twice. Your row and your player key are deleted at once.</li>
+        <li><strong>No longer have the App?</strong> Uninstalling it does not remove you from the ranking. Write to <a href="mailto:contact@rjappstudio.in?subject=Tapaway%3A%20delete%20my%20ranking%20data">contact@rjappstudio.in</a> with your ranking nickname, and we will delete your row and player key.</li>
         <li>To delete your progress, uninstall the App or clear its data in Android's settings.</li>
         <li>To change your ad consent, use the App's Settings; to limit ad personalisation, use your device's ad settings.</li>
         <li>To ask us to delete the usage statistics linked to your app-instance identifier, contact us at the address below.</li>
